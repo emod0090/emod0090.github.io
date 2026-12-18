@@ -1,0 +1,4 @@
+interface:
+  display_name: "Website umsetzen"
+  short_description: "Websites nach Vorlage erstellen und gezielt anpassen"
+  default_prompt: "Nutze $website-build und setze das bereitgestellte Design um."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Website-Agent"
+  short_description: "Websiteaufträge mit passenden Skills bearbeiten"
+  default_prompt: "Nutze $website-agent für den gesamten Websiteauftrag."

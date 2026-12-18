@@ -1,0 +1,30 @@
+{
+  "checked_at": "2026-11-24T19:05:52+00:00",
+  "public_directory": "public",
+  "base_url": "https://othman-gebaeudereinigung.de",
+  "summary": {
+    "html_files": 4,
+    "css_files": 1,
+    "local_references": 29,
+    "errors": 0,
+    "warnings": 1
+  },
+  "findings": [
+    {
+      "level": "warning",
+      "file": "index.html",
+      "message": "Formular vorhanden: Zustellung und externe Dienste nicht lokal geprüft"
+    }
+  ],
+  "external_origins_not_checked": [
+    "https://api.web3forms.com",
+    "https://www.google.com"
+  ],
+  "limits": [
+    "Keine Netzwerkzugriffe",
+    "Keine Browser- oder JavaScript-Prüfung",
+    "Keine Formularzustellung",
+    "Kein vollständiger HTML/CSS-Validator",
+    "Keine dynamischen Routen oder serverseitigen Weiterleitungen"
+  ]
+}

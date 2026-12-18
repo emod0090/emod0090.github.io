@@ -1,0 +1,4 @@
+interface:
+  display_name: "Website prüfen"
+  short_description: "Funktionen, Darstellung und lokale Verweise prüfen"
+  default_prompt: "Nutze $website-check und prüfe die betroffenen Funktionen."

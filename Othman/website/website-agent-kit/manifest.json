@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "files": {
+    "agents/website.toml": "103cc3859ad2df6587382c26186af9f327a6a17aa6d6f1ada8fec910d2e27fc3",
+    "skills/website-agent/SKILL.md": "04e4231b8d21f5cd48317078c9e90d59b0ab23e37100fcc15efa396be57d8a90",
+    "skills/website-agent/agents/openai.yaml": "f066a07d5186fb62fce694a890da8eac5d8a5a099aa498752c25b1e6dc59aea3",
+    "skills/website-build/SKILL.md": "203d5a33341ce9ac3fb91fb252443c8f63a4d63256e7b280d359e6adbeb6051e",
+    "skills/website-build/agents/openai.yaml": "a1403d2067904dbb267a98ede85805e66cfa25c72f9d42ecfd4069503806630b",
+    "skills/website-check/SKILL.md": "660747824e34f9a6a85bd2505b335010cb80377b537910367e5c877dd1e80906",
+    "skills/website-check/agents/openai.yaml": "6cd2eca715d1a2ebf1b5d11feac9abb9900dcc10db80087c67ccdce38cfb49c1",
+    "skills/website-check/scripts/check_site.py": "7e76e608ecfaa13a9ed21c426267eab701af3d70f9186cdb3368edb801cdf094",
+    "skills/website-deploy/SKILL.md": "90bdd39919758f5a74a1bc4296f6bcaf52ba42f1216479a42d2290f8206885ef",
+    "skills/website-deploy/agents/openai.yaml": "7037283fda218154222baa4d76aae2c588ba75f92cafccb433f83c8883ed2849",
+    "skills/website-handover/SKILL.md": "7b94790eabfcdf9f239f6f6af8a830735ea295fdb7a7ecc5a7f592815768d96f",
+    "skills/website-handover/agents/openai.yaml": "4f450873c0d05c3dec559a8e519461643edfef4a58a24a227f28c411db6c1c18",
+    "skills/website-start/SKILL.md": "454743e78ff08f8602824484d0b7eed61d898996f6922c954ff803180aaf2e0f",
+    "skills/website-start/agents/openai.yaml": "26f96458ba60472cedba85024bcf9a40121921b8b8ce6fa5217de757d73e6c75",
+    "skills/website-start/assets/project-docs/betrieb.md": "ab6e73c541bcbd3408856dd0a75d7921d3af2e0f4634df9929e2c9c03a97e2ae",
+    "skills/website-start/assets/project-docs/briefing.md": "d3c5371e1e38e8ee4356065ed55751edd216fcba7cd7ff40978166e3e954c208",
+    "skills/website-start/assets/project-docs/design-README.md": "de934a41600e53a65d982c9f99dc1ba8fadcad85ef2f4c456f7b027eb5cf0496",
+    "skills/website-start/assets/project-docs/status.md": "846d1aa6502be10f01ec6cec5432583adcb311943a4873771e12106442086cc8"
+  }
+}

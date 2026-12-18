@@ -1,23 +1,25 @@
 {
-    "hosting": {
-      "public": "/",
-      "headers": [
-        {
-          "source": "**",
-          "headers": [
-            {
-              "key": "Cache-Control",
-              "value": "no-store"
-            }
-          ]
-        }
-      ],
-      "redirects": [
-        {
-          "source": "/!(403.html)", 
-          "destination": "/403.html",
-          "type": 307
-        }
-      ]
-    }
+  "hosting": {
+    "public": ".",
+    "ignore": [
+      "**/.*",
+      "**/node_modules/**",
+      "firebase*.json",
+      "firebase-debug*.log",
+      "package*.json",
+      "docs/**"
+    ],
+    "headers": [
+      {
+        "source": "**",
+        "headers": [
+          { "key": "Cache-Control", "value": "no-store" }
+        ]
+      }
+    ],
+    "redirects": [
+      { "source": "/kontakt.html", "destination": "/#kontakt", "type": 302 },
+      { "source": "/403.html", "destination": "/", "type": 302 }
+    ]
   }
+}

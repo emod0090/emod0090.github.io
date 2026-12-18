@@ -1,0 +1,106 @@
+/* Athos: vorläufige Template-Basis. Das spätere Design beginnt bei diesen Tokens. */
+:root {
+  --color-background: #141414;
+  --color-surface: #202020;
+  --color-deep: #101010;
+  --color-white: #ffffff;
+  --color-accent-text: #ef9297;
+  color-scheme: dark;
+  --color-ink: #f6f3ed;
+  --color-muted: #b8b5af;
+  --color-red: #9f292f;
+  --color-gold: #c3a66c;
+  --color-border: #414141;
+  --font-heading: Georgia, "Times New Roman", serif;
+  --font-body: Arial, Helvetica, sans-serif;
+  --content-width: 72rem;
+}
+* { box-sizing: border-box; }
+body { overflow-wrap: anywhere; }
+.hero > *, .contact-layout > *, .team-member > * { min-width: 0; }
+body { margin: 0; background: var(--color-background); color: var(--color-ink); font: 1rem/1.65 var(--font-body); }
+a { color: inherit; text-underline-offset: .25em; }
+a:hover { text-decoration-thickness: .15em; }
+a, button, input, textarea { -webkit-tap-highlight-color: transparent; }
+:focus-visible { outline: 3px solid var(--color-gold); outline-offset: 5px; }
+.site-footer :focus-visible { outline-color: var(--color-gold); }
+.wrap { width: min(var(--content-width), calc(100% - 4rem)); margin-inline: auto; }
+h1, h2, h3, .brand { font-family: var(--font-heading); font-weight: 400; }
+h1, h2 { line-height: 1.08; letter-spacing: -.035em; text-wrap: balance; }
+h1 { font-size: clamp(2.75rem, 6vw, 5.5rem); margin: .2em 0 .45em; }
+h2 { font-size: clamp(2rem, 3.5vw, 3.25rem); margin: .25em 0 .6em; }
+p { margin: 0 0 1rem; }
+.lead { font-size: 1.25rem; max-width: 42ch; }
+.muted { color: var(--color-muted); }
+.eyebrow { font-size: .875rem; letter-spacing: .12em; text-transform: uppercase; color: var(--color-accent-text); margin: 0 0 1rem; }
+.skip-link { position: absolute; left: 1rem; top: -6rem; padding: .75rem 1rem; background: var(--color-surface); z-index: 10; }
+.skip-link:focus { top: 1rem; }
+.site-header { padding-block: 1.5rem; display: flex; align-items: center; justify-content: space-between; gap: 2rem; border-bottom: 1px solid var(--color-border); }
+.brand { font-size: 2.4rem; line-height: 1; text-decoration: none; }
+.brand span { display: block; font: .75rem/1.5 var(--font-body); letter-spacing: .22em; text-transform: uppercase; margin-top: .4rem; }
+nav { display: flex; gap: .6rem 1.8rem; flex-wrap: wrap; }
+nav a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; }
+nav a:hover, nav a[aria-current="page"] { text-decoration: underline; }
+.hero { display: grid; grid-template-columns: 1.2fr 1fr; gap: 5rem; align-items: center; padding-block: 5rem; }
+.hero-copy .muted { max-width: 47ch; }
+.image-placeholder { background: var(--color-surface); color: var(--color-muted); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .35rem; padding: 1.5rem; text-align: center; border: 1px solid var(--color-border); }
+.image-placeholder small { font-size: .875rem; }
+.hero-image { min-height: 28rem; border-top: 4px solid var(--color-red); }
+.actions { display: flex; gap: 1.25rem; align-items: center; flex-wrap: wrap; margin-top: 2rem; }
+.button { display: inline-block; background: var(--color-red); color: var(--color-white); padding: .85rem 1.2rem; border: 1px solid var(--color-red); font: inherit; text-decoration: none; text-align: center; min-height: 48px; }
+a.button:hover { background: #b43239; border-color: #b43239; }
+.text-link { display: inline-block; padding-block: .65rem; }
+.intro-section, .split { display: grid; grid-template-columns: 1fr 1.2fr; gap: 6rem; align-items: start; }
+.intro-section { padding-block: 3rem 5rem; border-top: 1px solid var(--color-border); }
+.section-copy { max-width: 48ch; padding-top: 2rem; }
+.team-teaser { background: var(--color-deep); color: var(--color-ink); padding-block: 4rem; }
+.team-teaser .eyebrow { color: var(--color-gold); }
+.team-teaser :focus-visible { outline-color: var(--color-gold); }
+.contact-teaser { display: flex; justify-content: space-between; gap: 3rem; align-items: center; padding-block: 5rem; }
+.site-footer { background: var(--color-deep); color: var(--color-ink); padding-block: 2.5rem; }
+.footer-inner { display: flex; gap: 2rem; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+.footer-inner p { margin: 0; font-size: .875rem; }
+.page-heading { padding-block: 4rem 3rem; }
+.team-list { padding-bottom: 5rem; }
+.team-member { display: grid; grid-template-columns: minmax(0, .75fr) minmax(0, 1fr); align-items: center; gap: 4rem; padding-block: 2rem; border-top: 1px solid var(--color-border); max-width: 57rem; }
+.team-member:nth-child(2) { margin-left: auto; }
+.portrait { min-height: 18rem; }
+.contact-layout { display: grid; grid-template-columns: .8fr 1.2fr; gap: 5rem; padding-bottom: 5rem; }
+.contact-details { margin: 2rem 0; }
+.contact-details dt { font-weight: 700; margin-top: 1.5rem; }
+.contact-details dd { margin: .25rem 0 0; color: var(--color-muted); }
+.reservation { background: var(--color-surface); padding: 2rem; }
+.notice { border-left: 3px solid var(--color-accent-text); padding: .5rem 0 .5rem 1rem; margin-bottom: 2rem; }
+/* Reservierung: statische Vorschau bis zur Anbindung der gewählten Plattform. */
+.booking-steps { margin: 2rem 0; padding: 0; list-style: none; }
+.booking-steps li { padding-block: 1.2rem; border-top: 1px solid var(--color-border); }
+.booking-steps h3 { font-size: 1.5rem; margin: 0 0 .35rem; line-height: 1.2; }
+.booking-steps p { color: var(--color-muted); margin: 0; }
+.booking-placeholder { padding: 1.5rem; border: 1px dashed var(--color-gold); background: var(--color-background); }
+.booking-placeholder h3 { font-size: 1.7rem; line-height: 1.2; margin: 0 0 1rem; }
+.booking-placeholder .eyebrow { color: var(--color-gold); }
+button:disabled { cursor: not-allowed; opacity: 1; margin-top: .5rem; }
+.legal-content { padding-bottom: 6rem; min-height: 40vh; }
+.legal-content p { max-width: 65ch; }
+@media (max-width: 54rem) {
+  .hero, .intro-section, .split, .contact-layout { gap: 2rem; }
+  .hero-image { min-height: 23rem; }
+  .site-header { align-items: start; }
+  nav { gap: .5rem 1rem; }
+  .contact-teaser { align-items: start; flex-direction: column; gap: 1rem; }
+}
+@media (max-width: 40rem) {
+  .wrap { width: calc(100% - 2rem); }
+  .site-header { flex-direction: column; gap: 1.25rem; }
+  .hero, .intro-section, .split, .contact-layout, .team-member { grid-template-columns: 1fr; }
+  .hero { padding-block: 2.5rem; }
+  .hero-image { min-height: 19rem; }
+  .section-copy { padding-top: 0; }
+  .intro-section, .team-teaser, .contact-teaser { padding-block: 2.5rem; }
+  .page-heading { padding-block: 2.5rem 1.5rem; }
+  .team-member { gap: 1.5rem; }
+  .portrait { min-height: 20rem; }
+  .reservation { padding: 1.25rem; }
+  .footer-inner { align-items: start; flex-direction: column; }
+  .actions { align-items: start; flex-direction: column; gap: .6rem; }
+}

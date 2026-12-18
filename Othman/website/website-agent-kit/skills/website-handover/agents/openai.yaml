@@ -1,0 +1,4 @@
+interface:
+  display_name: "Website übergeben"
+  short_description: "Arbeitsstand und Pflege einer Website dokumentieren"
+  default_prompt: "Nutze $website-handover für die Übergabe dieses Projekts."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Website veröffentlichen"
+  short_description: "Geprüfte Websites auf dem vereinbarten Ziel deployen"
+  default_prompt: "Nutze $website-deploy für das dokumentierte Deploymentziel."
