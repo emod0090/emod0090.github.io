@@ -11,15 +11,15 @@
 </head>
 <body class="confirmation">
   <main class="wrap">
-    <a href="index.html"><img class="logo" src="images/logo-full-silver.svg" alt="Dani’s Dellentechnik – Startseite" width="926" height="256"></a>
+    <a href="/"><img class="logo" src="images/logo-full-silver.svg" alt="Dani’s Dellentechnik – Startseite" width="926" height="256"></a>
     <h1>Vielen Dank<br><span>für Ihre Anfrage.</span></h1>
     <p>Wir melden uns so bald wie möglich bei Ihnen.</p>
     <address>
       <a href="tel:+491607726271">+49 160 77 26 271</a>
       <a href="mailto:danisdellentechnik@outlook.de">danisdellentechnik@outlook.de</a>
-      <a href="https://www.google.com/maps/search/?api=1&amp;query=Danis+Dellentechnik+Stra%C3%9F%C3%A4cker+25+Murnau">Straßäcker 25, 82418 Murnau am Staffelsee</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Danis+Dellentechnik+Stra%C3%9F%C3%A4cker+25+Murnau">Werkstatt · Straßäcker 25, 82418 Murnau am Staffelsee</a>
     </address>
-    <a class="button" href="index.html">Zur Startseite</a>
+    <a class="button" href="/">Zur Startseite</a>
     <div id="timer" hidden>
       <small>Automatische Rückkehr zur Startseite in <time>30 Sekunden</time>.</small>
       <button type="button">Weiterleitung stoppen</button>
@@ -42,7 +42,7 @@
       const remaining = Math.ceil((deadline - Date.now()) / 1000);
       if (remaining <= 0) {
         clearInterval(countdown);
-        location.replace('index.html');
+        location.replace('/');
         return;
       }
       counter.textContent = remaining === 1 ? '1 Sekunde' : remaining + ' Sekunden';

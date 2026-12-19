@@ -18,6 +18,7 @@
       }
     ],
     "redirects": [
+      { "source": "/index.html", "destination": "/", "type": 301 },
       { "source": "/kontakt.html", "destination": "/#kontakt", "type": 302 },
       { "source": "/403.html", "destination": "/", "type": 302 }
     ]

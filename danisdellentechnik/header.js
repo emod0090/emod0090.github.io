@@ -9,3 +9,12 @@ measureHeader();
 new ResizeObserver(measureHeader).observe(header);
 updateHeader();
 window.addEventListener('scroll', updateHeader, {passive: true});
+
+// Den Sprung zum Seitenanfang beibehalten, den Anker aus der URL entfernen.
+function clearStartHash() {
+  if (location.hash === '#start' && location.protocol !== 'file:') {
+    history.replaceState(history.state, '', location.pathname + location.search);
+  }
+}
+clearStartHash();
+window.addEventListener('hashchange', clearStartHash);
