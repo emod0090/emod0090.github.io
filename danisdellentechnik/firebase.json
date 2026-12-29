@@ -11,16 +11,67 @@
     ],
     "headers": [
       {
-        "source": "**",
+        "source": "/",
         "headers": [
-          { "key": "Cache-Control", "value": "no-store" }
+          {
+            "key": "Cache-Control",
+            "value": "no-cache"
+          }
+        ]
+      },
+      {
+        "source": "**/*.html",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache"
+          }
+        ]
+      },
+      {
+        "source": "**/*.@(css|js)",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=3600"
+          }
+        ]
+      },
+      {
+        "source": "**/*.@(webp|jpg|jpeg|png|svg|ico)",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=86400"
+          }
+        ]
+      },
+      {
+        "source": "/@(robots.txt|sitemap.xml)",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache"
+          }
         ]
       }
     ],
     "redirects": [
-      { "source": "/index.html", "destination": "/", "type": 301 },
-      { "source": "/kontakt.html", "destination": "/#kontakt", "type": 302 },
-      { "source": "/403.html", "destination": "/", "type": 302 }
+      {
+        "source": "/index.html",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/kontakt.html",
+        "destination": "/#kontakt",
+        "type": 302
+      },
+      {
+        "source": "/403.html",
+        "destination": "/",
+        "type": 302
+      }
     ]
   }
 }
